@@ -366,7 +366,7 @@
     "B": 0,
     "C": 0,
     "CALLSIGN": "MMCX2",
-    "COG": 54.6,
+    "COG": 360,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
@@ -374,17 +374,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50266,
-    "LONGITUDE": -0.05794,
+    "LONGITUDE": -0.05795,
     "MMSI": 232043472,
     "NAME": "NINA MACKAY 3",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.2,
-    "TIME": "2026-11-29 18:15:30 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-11-29 19:09:30 GMT",
     "TYPE": 55,
-    "last_seen": "2026-11-29T17:12:33.165167",
+    "last_seen": "2026-11-29T18:16:58.275752",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-29T18:16:58.275752"
+  "last_seen": "2026-11-29T19:12:23.181082"
 }
