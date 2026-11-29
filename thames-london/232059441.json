@@ -446,7 +446,7 @@
     "B": 12,
     "C": 10,
     "CALLSIGN": "MRPS2",
-    "COG": 351.5,
+    "COG": 3.9,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 1.5,
@@ -454,17 +454,17 @@
     "HEADING": 511,
     "IMO": 1076082,
     "LATITUDE": 51.50507,
-    "LONGITUDE": -0.02832,
+    "LONGITUDE": -0.02834,
     "MMSI": 232059441,
     "NAME": "ORBIT CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.2,
-    "TIME": "2026-11-29 17:12:13 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-11-29 18:16:44 GMT",
     "TYPE": 60,
-    "last_seen": "2026-11-29T16:15:00.554047",
+    "last_seen": "2026-11-29T17:12:33.169069",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-29T17:12:33.169069"
+  "last_seen": "2026-11-29T18:16:58.278792"
 }
