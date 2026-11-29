@@ -2,32 +2,33 @@
   "dates_seen": [
     "2026-06-04",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "last_full_data": {
     "A": 5,
     "B": 5,
     "C": 5,
     "CALLSIGN": "",
-    "COG": 282.2,
+    "COG": 151.6,
     "D": 5,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
     "HEADING": 456,
     "IMO": 0,
-    "LATITUDE": 51.48122,
-    "LONGITUDE": 0.03203,
+    "LATITUDE": 51.48082,
+    "LONGITUDE": 0.03238,
     "MMSI": 260602581,
-    "NAME": "TRACKERTEST1-44%",
+    "NAME": "TRACKERTEST1-37%",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.2,
-    "TIME": "2026-11-28 12:18:27 GMT",
+    "SOG": 0.3,
+    "TIME": "2026-11-29 01:13:41 GMT",
     "TYPE": 0,
-    "last_seen": "2026-11-27T22:15:01.562263",
+    "last_seen": "2026-11-28T12:19:03.551671",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-28T12:19:03.551671"
+  "last_seen": "2026-11-29T01:15:55.823215"
 }
