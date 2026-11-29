@@ -479,32 +479,33 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "last_full_data": {
     "A": 8,
     "B": 91,
     "C": 16,
     "CALLSIGN": "MLLN8",
-    "COG": 245.6,
+    "COG": 307.4,
     "D": 1,
     "DEST": "GBCHN",
     "DRAUGHT": 6.2,
-    "ETA": "11-29 00:30",
-    "HEADING": 106,
+    "ETA": "11-29 14:30",
+    "HEADING": 105,
     "IMO": 8902278,
     "LATITUDE": 51.49537,
-    "LONGITUDE": 0.02385,
+    "LONGITUDE": 0.02401,
     "MMSI": 232000790,
     "NAME": "CITY OF WESTMINSTER",
-    "NAVSTAT": 5,
+    "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-11-28 07:14:30 GMT",
+    "TIME": "2026-11-29 15:13:24 GMT",
     "TYPE": 33,
-    "last_seen": "2026-11-28T06:22:31.450247",
+    "last_seen": "2026-11-28T07:14:47.121427",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-28T07:14:47.121427"
+  "last_seen": "2026-11-29T15:13:42.428538"
 }
