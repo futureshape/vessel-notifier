@@ -752,32 +752,33 @@
     "2026-11-25",
     "2026-11-26",
     "2026-11-27",
-    "2026-11-28"
+    "2026-11-28",
+    "2026-11-29"
   ],
   "last_full_data": {
     "A": 8,
     "B": 14,
     "C": 7,
     "CALLSIGN": "2DGB2",
-    "COG": 0,
+    "COG": 48.7,
     "D": 1,
     "DEST": "THAMES/OPPS",
     "DRAUGHT": 2.2,
     "ETA": "04-17 17:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.4946,
-    "LONGITUDE": 0.02766,
+    "LATITUDE": 51.49483,
+    "LONGITUDE": 0.02675,
     "MMSI": 235078634,
     "NAME": "RECOVERY",
-    "NAVSTAT": 5,
+    "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-11-28 18:51:50 GMT",
+    "SOG": 5.3,
+    "TIME": "2026-11-29 08:18:28 GMT",
     "TYPE": 52,
-    "last_seen": "2026-11-28T17:12:25.459719",
+    "last_seen": "2026-11-28T19:12:27.665385",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-28T19:12:27.665385"
+  "last_seen": "2026-11-29T08:18:47.335797"
 }
