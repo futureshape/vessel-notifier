@@ -743,32 +743,33 @@
     "2026-11-22",
     "2026-11-23",
     "2026-11-24",
-    "2026-11-29"
+    "2026-11-29",
+    "2026-11-30"
   ],
   "last_full_data": {
     "A": 16,
     "B": 22,
     "C": 5,
     "CALLSIGN": "MMNW9",
-    "COG": 49.1,
+    "COG": 164,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "01-01 00:00",
-    "HEADING": 293,
+    "HEADING": 294,
     "IMO": 9963504,
-    "LATITUDE": 51.50745,
-    "LONGITUDE": 0.00622,
+    "LATITUDE": 51.5075,
+    "LONGITUDE": 0.00615,
     "MMSI": 232044560,
     "NAME": "CELESTIAL CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-11-29 23:13:47 GMT",
+    "TIME": "2026-11-30 00:38:55 GMT",
     "TYPE": 45,
-    "last_seen": "2026-11-29T22:14:05.014252",
+    "last_seen": "2026-11-29T23:14:06.945365",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-29T23:14:06.945365"
+  "last_seen": "2026-11-30T00:39:15.344267"
 }
