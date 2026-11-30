@@ -544,7 +544,7 @@
     "B": 3,
     "C": 1,
     "CALLSIGN": "VSSC5",
-    "COG": 360,
+    "COG": 96.9,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 0,
@@ -552,17 +552,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50425,
-    "LONGITUDE": -0.07332,
+    "LONGITUDE": -0.07315,
     "MMSI": 235055062,
     "NAME": "CONQUESTOR",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-11-30 15:15:27 GMT",
+    "SOG": 2.8,
+    "TIME": "2026-11-30 16:16:38 GMT",
     "TYPE": 80,
-    "last_seen": "2026-11-30T14:17:39.085793",
+    "last_seen": "2026-11-30T15:15:42.704834",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-30T15:15:42.704834"
+  "last_seen": "2026-11-30T16:17:08.513085"
 }
