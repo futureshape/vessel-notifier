@@ -847,7 +847,7 @@
     "B": 25,
     "C": 5,
     "CALLSIGN": "MBFP9",
-    "COG": 360,
+    "COG": 103.8,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -855,17 +855,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50736,
-    "LONGITUDE": 0.00662,
+    "LONGITUDE": 0.00657,
     "MMSI": 232008821,
     "NAME": "JUPITER CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-11-30 20:15:33 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-11-30 21:15:03 GMT",
     "TYPE": 40,
-    "last_seen": "2026-11-30T19:13:39.429190",
+    "last_seen": "2026-11-30T20:15:40.563559",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-30T20:15:40.563559"
+  "last_seen": "2026-11-30T21:15:13.371102"
 }
