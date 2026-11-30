@@ -21,7 +21,7 @@
     "B": 5,
     "C": 3,
     "CALLSIGN": "GAAW",
-    "COG": 306.4,
+    "COG": 290.7,
     "D": 3,
     "DEST": "",
     "DRAUGHT": 0,
@@ -29,17 +29,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50494,
-    "LONGITUDE": -0.07105,
+    "LONGITUDE": -0.07106,
     "MMSI": 232002940,
     "NAME": "HMS PUNCHER",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-11-30 16:15:00 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-11-30 17:12:02 GMT",
     "TYPE": 35,
-    "last_seen": "2026-11-30T15:15:42.707198",
+    "last_seen": "2026-11-30T16:17:08.514587",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-30T16:17:08.514587"
+  "last_seen": "2026-11-30T17:14:52.192740"
 }
