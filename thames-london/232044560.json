@@ -752,7 +752,7 @@
     "B": 22,
     "C": 5,
     "CALLSIGN": "MMNW9",
-    "COG": 107.5,
+    "COG": 317.7,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -760,17 +760,17 @@
     "HEADING": 294,
     "IMO": 9963504,
     "LATITUDE": 51.50746,
-    "LONGITUDE": 0.00619,
+    "LONGITUDE": 0.00617,
     "MMSI": 232044560,
     "NAME": "CELESTIAL CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 0,
-    "SOG": 0,
-    "TIME": "2026-12-01 07:26:26 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-01 08:26:16 GMT",
     "TYPE": 45,
-    "last_seen": "2026-12-01T06:33:55.509244",
+    "last_seen": "2026-12-01T07:26:36.086601",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-01T07:26:36.086601"
+  "last_seen": "2026-12-01T08:26:39.778833"
 }
