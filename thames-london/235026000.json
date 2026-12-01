@@ -116,32 +116,38 @@
     "2026-08-19",
     "2026-08-20",
     "2026-08-21",
-    "2026-08-29"
+    "2026-08-29",
+    "2026-12-01"
   ],
   "last_full_data": {
     "A": 10,
     "B": 9,
     "C": 3,
     "CALLSIGN": "ZQER2",
-    "COG": 179.5,
+    "COG": 350.7,
     "D": 2,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50709,
-    "LONGITUDE": -0.0717,
+    "LATITUDE": 51.50778,
+    "LONGITUDE": -0.07063,
     "MMSI": 235026000,
     "NAME": "CATALINA OF SOUTHAMP",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-08-29 22:15:13 GMT",
+    "TIME": "2026-12-01 13:20:09 GMT",
     "TYPE": 37,
-    "last_seen": "2026-08-29T21:17:55.205363",
-    "received_by_stations": []
+    "last_seen": "2026-08-29T22:18:09.367939",
+    "received_by_stations": [
+      2258,
+      2648,
+      3999,
+      4477
+    ]
   },
-  "last_seen": "2026-08-29T22:18:09.367939"
+  "last_seen": "2026-12-01T13:22:14.821612"
 }
