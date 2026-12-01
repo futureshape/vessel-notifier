@@ -779,32 +779,33 @@
     "2026-11-27",
     "2026-11-28",
     "2026-11-29",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "last_full_data": {
     "A": 30,
     "B": 8,
     "C": 2,
     "CALLSIGN": "MVMT8",
-    "COG": 327,
+    "COG": 251.6,
     "D": 7,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50694,
-    "LONGITUDE": 0.00753,
+    "LATITUDE": 51.50489,
+    "LONGITUDE": 0.01037,
     "MMSI": 235057012,
     "NAME": "TORNADO CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.8,
-    "TIME": "2026-11-30 23:14:06 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-01 06:33:27 GMT",
     "TYPE": 40,
-    "last_seen": "2026-11-30T22:16:49.568187",
+    "last_seen": "2026-11-30T23:14:09.261890",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-30T23:14:09.261890"
+  "last_seen": "2026-12-01T06:33:55.511307"
 }
