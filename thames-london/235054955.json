@@ -198,32 +198,33 @@
     "2026-11-02",
     "2026-11-04",
     "2026-11-06",
-    "2026-11-10"
+    "2026-11-10",
+    "2026-12-02"
   ],
   "last_full_data": {
     "A": 61,
     "B": 0,
     "C": 0,
     "CALLSIGN": "MWSC8",
-    "COG": 360,
+    "COG": 329.6,
     "D": 14,
     "DEST": "LONDON",
     "DRAUGHT": 1.5,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50906,
-    "LONGITUDE": -0.11859,
+    "LATITUDE": 51.50873,
+    "LONGITUDE": -0.11885,
     "MMSI": 235054955,
     "NAME": "SILVER STURGEON",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-11-10 21:05:46 GMT",
+    "SOG": 0.6,
+    "TIME": "2026-12-02 12:28:14 GMT",
     "TYPE": 69,
-    "last_seen": "2026-11-10T20:14:56.015342",
+    "last_seen": "2026-11-10T21:13:05.700243",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-10T21:13:05.700243"
+  "last_seen": "2026-12-02T12:28:43.123736"
 }
