@@ -104,32 +104,37 @@
     "2025-11-17",
     "2025-12-29",
     "2026-04-28",
-    "2026-05-19"
+    "2026-05-19",
+    "2026-12-02"
   ],
   "last_full_data": {
     "A": 15,
     "B": 2,
     "C": 3,
     "CALLSIGN": "GCSX",
-    "COG": 88.7,
+    "COG": 273,
     "D": 1,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49248,
-    "LONGITUDE": -0.12427,
+    "LATITUDE": 51.49936,
+    "LONGITUDE": -0.12101,
     "MMSI": 235054655,
     "NAME": "HURLINGHAM",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-05-19 14:51:12 GMT",
+    "TIME": "2026-12-02 13:21:00 GMT",
     "TYPE": 60,
-    "last_seen": "2026-05-19T13:24:58.997553",
-    "received_by_stations": []
+    "last_seen": "2026-05-19T15:17:06.712479",
+    "received_by_stations": [
+      2103,
+      2648,
+      4477
+    ]
   },
-  "last_seen": "2026-05-19T15:17:06.712479"
+  "last_seen": "2026-12-02T13:21:16.494228"
 }

@@ -223,7 +223,7 @@
     "B": 6,
     "C": 4,
     "CALLSIGN": "MNSY6",
-    "COG": 2.9,
+    "COG": 228.1,
     "D": 4,
     "DEST": "GBLON",
     "DRAUGHT": 1.8,
@@ -231,17 +231,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.51027,
-    "LONGITUDE": -0.11473,
+    "LONGITUDE": -0.11472,
     "MMSI": 235076403,
     "NAME": "SEADOG",
     "NAVSTAT": 0,
-    "PAC": 0,
+    "PAC": 1,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-02 12:28:32 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-02 13:21:12 GMT",
     "TYPE": 39,
-    "last_seen": "2026-12-02T11:20:22.370838",
+    "last_seen": "2026-12-02T12:28:43.124920",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-02T12:28:43.124920"
+  "last_seen": "2026-12-02T13:21:16.495828"
 }
