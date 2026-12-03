@@ -590,17 +590,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.46344,
-    "LONGITUDE": -0.19911,
+    "LONGITUDE": -0.19915,
     "MMSI": 235080607,
     "NAME": "RNLI LIFEBOAT E 09",
     "NAVSTAT": 5,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-03 06:34:04 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-03 07:25:02 GMT",
     "TYPE": 99,
-    "last_seen": "2026-12-03T05:22:24.024935",
+    "last_seen": "2026-12-03T06:34:24.523111",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-03T06:34:24.523111"
+  "last_seen": "2026-12-03T07:26:37.500858"
 }
