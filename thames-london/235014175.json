@@ -11,30 +11,25 @@
     "B": 10,
     "C": 0,
     "CALLSIGN": "MDAY3",
-    "COG": 159.9,
+    "COG": 8.3,
     "D": 3,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49705,
-    "LONGITUDE": -0.0055,
+    "LATITUDE": 51.50544,
+    "LONGITUDE": -0.07252,
     "MMSI": 235014175,
     "NAME": "DARK STAR",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 6.8,
-    "TIME": "2026-12-03 08:26:19 GMT",
+    "SOG": 1.1,
+    "TIME": "2026-12-03 09:21:25 GMT",
     "TYPE": 37,
-    "last_seen": "2025-12-15T11:16:30.174523",
-    "received_by_stations": [
-      2648,
-      3129,
-      3999,
-      4477
-    ]
+    "last_seen": "2026-12-03T08:26:23.980500",
+    "received_by_stations": []
   },
-  "last_seen": "2026-12-03T08:26:23.980500"
+  "last_seen": "2026-12-03T09:22:39.070659"
 }
