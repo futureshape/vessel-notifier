@@ -504,7 +504,7 @@
     "B": 10,
     "C": 3,
     "CALLSIGN": "2DPL4",
-    "COG": 360,
+    "COG": 343.9,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1.8,
@@ -512,17 +512,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.49463,
-    "LONGITUDE": -0.03186,
+    "LONGITUDE": -0.03185,
     "MMSI": 235081174,
     "NAME": "HAVEN SUPPORTER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-04 10:16:00 GMT",
+    "SOG": 0.4,
+    "TIME": "2026-12-04 11:14:38 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-04T09:17:02.992272",
+    "last_seen": "2026-12-04T10:16:21.324133",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-04T10:16:21.324133"
+  "last_seen": "2026-12-04T11:14:49.042116"
 }
