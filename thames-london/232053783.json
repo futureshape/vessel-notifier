@@ -786,20 +786,20 @@
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "08-21 15:45",
-    "HEADING": 292,
+    "HEADING": 291,
     "IMO": 9997256,
-    "LATITUDE": 51.50729,
-    "LONGITUDE": 0.00609,
+    "LATITUDE": 51.5073,
+    "LONGITUDE": 0.0061,
     "MMSI": 232053783,
     "NAME": "MARS CLIPPER",
-    "NAVSTAT": 0,
+    "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
-    "SOG": 0.1,
-    "TIME": "2026-12-04 00:31:57 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-04 05:13:51 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-03T22:19:08.947233",
+    "last_seen": "2026-12-04T00:58:47.190110",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-04T00:58:47.190110"
+  "last_seen": "2026-12-04T05:16:35.687942"
 }
