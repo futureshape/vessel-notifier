@@ -186,7 +186,7 @@
     "B": 15,
     "C": 1,
     "CALLSIGN": "2IMU7",
-    "COG": 159.3,
+    "COG": 0,
     "D": 4,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -194,17 +194,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50695,
-    "LONGITUDE": -0.11792,
+    "LONGITUDE": -0.11788,
     "MMSI": 235111064,
     "NAME": "ONYX OF LONDON",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-05 17:12:02 GMT",
+    "TIME": "2026-12-05 18:01:21 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-04T23:14:05.881556",
+    "last_seen": "2026-12-05T17:12:40.514222",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-05T17:12:40.514222"
+  "last_seen": "2026-12-05T18:16:23.428784"
 }
