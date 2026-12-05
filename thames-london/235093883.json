@@ -592,29 +592,29 @@
     "2026-12-05"
   ],
   "last_full_data": {
-    "A": 409,
-    "B": 103,
-    "C": 39,
+    "A": 0,
+    "B": 0,
+    "C": 0,
     "CALLSIGN": "2FSP3",
     "COG": 360,
-    "D": 25,
+    "D": 0,
     "DEST": "GBLON",
     "DRAUGHT": 2.4,
     "ETA": "09-11 21:00",
-    "HEADING": 111,
+    "HEADING": 112,
     "IMO": 0,
     "LATITUDE": 51.50759,
-    "LONGITUDE": -0.08024,
+    "LONGITUDE": -0.0802,
     "MMSI": 235093883,
     "NAME": "SHAKEDOG",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-05 11:12:25 GMT",
+    "TIME": "2026-12-05 12:18:45 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-05T10:14:21.913012",
+    "last_seen": "2026-12-05T11:12:54.846780",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-05T11:12:54.846780"
+  "last_seen": "2026-12-05T12:19:05.377038"
 }
