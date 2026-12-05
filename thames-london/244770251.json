@@ -555,7 +555,7 @@
     "B": 5,
     "C": 2,
     "CALLSIGN": "PH3306",
-    "COG": 304.6,
+    "COG": 0,
     "D": 3,
     "DEST": "REEDS WHARF",
     "DRAUGHT": 0.2,
@@ -563,17 +563,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50239,
-    "LONGITUDE": -0.06998,
+    "LONGITUDE": -0.06995,
     "MMSI": 244770251,
     "NAME": "CORNELIA",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-05 00:34:01 GMT",
+    "TIME": "2026-12-05 01:16:20 GMT",
     "TYPE": 69,
-    "last_seen": "2026-12-04T23:14:05.889047",
+    "last_seen": "2026-12-05T00:34:30.221255",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-05T00:34:30.221255"
+  "last_seen": "2026-12-05T01:16:29.725692"
 }
