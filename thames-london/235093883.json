@@ -601,20 +601,20 @@
     "DEST": "GBLON",
     "DRAUGHT": 2.4,
     "ETA": "09-11 21:00",
-    "HEADING": 115,
+    "HEADING": 113,
     "IMO": 0,
-    "LATITUDE": 51.50758,
-    "LONGITUDE": -0.08024,
+    "LATITUDE": 51.50759,
+    "LONGITUDE": -0.08025,
     "MMSI": 235093883,
     "NAME": "SHAKEDOG",
     "NAVSTAT": 0,
     "PAC": 1,
-    "ROT": 0,
+    "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-05 22:12:46 GMT",
+    "TIME": "2026-12-05 23:12:35 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-05T21:13:26.918641",
+    "last_seen": "2026-12-05T22:13:24.706829",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-05T22:13:24.706829"
+  "last_seen": "2026-12-05T23:12:51.947221"
 }
