@@ -136,7 +136,7 @@
     "B": 0,
     "C": 0,
     "CALLSIGN": "MSAJ6",
-    "COG": 360,
+    "COG": 230,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
@@ -144,17 +144,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50778,
-    "LONGITUDE": -0.04862,
+    "LONGITUDE": -0.04894,
     "MMSI": 232060957,
     "NAME": "RAPTOR",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-05 13:13:38 GMT",
+    "SOG": 0.6,
+    "TIME": "2026-12-05 14:13:59 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-05T12:19:05.383557",
+    "last_seen": "2026-12-05T13:13:57.636520",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-05T13:13:57.636520"
+  "last_seen": "2026-12-05T14:14:33.205160"
 }
