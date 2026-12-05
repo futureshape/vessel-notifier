@@ -134,32 +134,33 @@
     "2026-11-08",
     "2026-11-21",
     "2026-11-26",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-05"
   ],
   "last_full_data": {
     "A": 13,
     "B": 22,
     "C": 1,
     "CALLSIGN": "ZIWW7",
-    "COG": 66.4,
+    "COG": 262.6,
     "D": 4,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "04-29 17:31",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50836,
-    "LONGITUDE": -0.11545,
+    "LATITUDE": 51.50929,
+    "LONGITUDE": -0.10982,
     "MMSI": 235054658,
     "NAME": "THAMES PRINCESS",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 5.1,
-    "TIME": "2026-12-04 20:58:10 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-05 15:13:05 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-04T20:16:07.025250",
+    "last_seen": "2026-12-04T21:14:15.724769",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-04T21:14:15.724769"
+  "last_seen": "2026-12-05T15:14:14.578950"
 }
