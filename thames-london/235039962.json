@@ -363,20 +363,20 @@
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
-    "HEADING": 125,
+    "HEADING": 126,
     "IMO": 0,
-    "LATITUDE": 51.46256,
-    "LONGITUDE": -0.31728,
+    "LATITUDE": 51.4626,
+    "LONGITUDE": -0.31722,
     "MMSI": 235039962,
     "NAME": "CHELSEA",
     "NAVSTAT": 0,
     "PAC": 0,
-    "ROT": 5,
-    "SOG": 0.1,
-    "TIME": "2026-12-06 08:08:45 GMT",
+    "ROT": -7,
+    "SOG": 0.2,
+    "TIME": "2026-12-06 09:13:43 GMT",
     "TYPE": 99,
-    "last_seen": "2026-12-05T16:14:38.761085",
+    "last_seen": "2026-12-06T08:18:00.894882",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-06T08:18:00.894882"
+  "last_seen": "2026-12-06T09:15:34.740511"
 }
