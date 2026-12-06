@@ -728,32 +728,33 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-05"
+    "2026-12-05",
+    "2026-12-06"
   ],
   "last_full_data": {
     "A": 19,
     "B": 19,
     "C": 7,
     "CALLSIGN": "MVLW4",
-    "COG": 114.7,
+    "COG": 319,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "08-21 15:45",
     "HEADING": 511,
     "IMO": 9451771,
-    "LATITUDE": 51.50494,
-    "LONGITUDE": 0.01046,
+    "LATITUDE": 51.50498,
+    "LONGITUDE": 0.01043,
     "MMSI": 235056986,
     "NAME": "TYPHOON CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-05 18:54:47 GMT",
+    "TIME": "2026-12-06 07:15:11 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-05T18:16:23.448404",
+    "last_seen": "2026-12-05T19:12:05.190164",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-05T19:12:05.190164"
+  "last_seen": "2026-12-06T07:15:22.067942"
 }
