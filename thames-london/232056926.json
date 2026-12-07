@@ -355,32 +355,33 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-05",
-    "2026-12-06"
+    "2026-12-06",
+    "2026-12-07"
   ],
   "last_full_data": {
     "A": 7,
     "B": 1,
     "C": 2,
     "CALLSIGN": "MPWH2",
-    "COG": 85.6,
+    "COG": 193.9,
     "D": 1,
     "DEST": "GREENWICH YACHT CLUB",
     "DRAUGHT": 2,
-    "ETA": "12-06 13:26",
+    "ETA": "12-07 20:26",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49562,
-    "LONGITUDE": 0.01879,
+    "LATITUDE": 51.49689,
+    "LONGITUDE": 0.01675,
     "MMSI": 232056926,
     "NAME": "THAMES NAVIGATOR",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-06 11:59:09 GMT",
+    "SOG": 2.2,
+    "TIME": "2026-12-07 10:15:39 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-06T11:12:55.255964",
+    "last_seen": "2026-12-06T12:19:15.341641",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-06T12:19:15.341641"
+  "last_seen": "2026-12-07T10:16:17.701686"
 }
