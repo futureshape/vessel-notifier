@@ -319,7 +319,7 @@
     "B": 8,
     "C": 1,
     "CALLSIGN": "",
-    "COG": 353.8,
+    "COG": 0,
     "D": 1,
     "DEST": "LONDON:OPS",
     "DRAUGHT": 0.1,
@@ -327,17 +327,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.48982,
-    "LONGITUDE": -0.23445,
+    "LONGITUDE": -0.23444,
     "MMSI": 235070805,
     "NAME": "WATCHDOG",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-07 07:20:25 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-07 08:19:24 GMT",
     "TYPE": 99,
-    "last_seen": "2026-12-07T06:33:31.397782",
+    "last_seen": "2026-12-07T07:21:01.348211",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-07T07:21:01.348211"
+  "last_seen": "2026-12-07T08:22:40.881351"
 }

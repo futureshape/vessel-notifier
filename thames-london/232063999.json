@@ -65,32 +65,33 @@
     "2026-11-24",
     "2026-11-25",
     "2026-11-26",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-12-07"
   ],
   "last_full_data": {
     "A": 17,
     "B": 23,
     "C": 7,
     "CALLSIGN": "MSWN8",
-    "COG": 218.7,
+    "COG": 63.8,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1.2,
     "ETA": "00-00 24:60",
-    "HEADING": 299,
+    "HEADING": 293,
     "IMO": 1079321,
-    "LATITUDE": 51.50766,
-    "LONGITUDE": 0.00616,
+    "LATITUDE": 51.5076,
+    "LONGITUDE": 0.00614,
     "MMSI": 232063999,
     "NAME": "LIGHTNING CLIPPER",
-    "NAVSTAT": 0,
+    "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-11-27 15:48:08 GMT",
+    "TIME": "2026-12-07 08:22:06 GMT",
     "TYPE": 60,
-    "last_seen": "2026-11-27T15:14:55.489329",
+    "last_seen": "2026-11-27T16:16:46.789260",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-27T16:16:46.789260"
+  "last_seen": "2026-12-07T08:22:40.892437"
 }
