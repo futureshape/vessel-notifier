@@ -860,32 +860,33 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-06",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "last_full_data": {
     "A": 7,
     "B": 25,
     "C": 5,
     "CALLSIGN": "MBFQ2",
-    "COG": 356,
+    "COG": 360,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50737,
-    "LONGITUDE": 0.00661,
+    "LATITUDE": 51.50735,
+    "LONGITUDE": 0.00664,
     "MMSI": 232008822,
     "NAME": "MERCURY CLIPPER",
     "NAVSTAT": 0,
-    "PAC": 1,
+    "PAC": 0,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-07 23:14:21 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-08 00:34:20 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-07T22:14:41.125086",
+    "last_seen": "2026-12-07T23:14:23.691650",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-07T23:14:23.691650"
+  "last_seen": "2026-12-08T00:34:40.688614"
 }
