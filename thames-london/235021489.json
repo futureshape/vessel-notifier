@@ -319,7 +319,7 @@
     "B": 11,
     "C": 1,
     "CALLSIGN": "MSVZ3",
-    "COG": 0,
+    "COG": 5.6,
     "D": 7,
     "DEST": "     GBLON",
     "DRAUGHT": 2,
@@ -327,17 +327,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.48762,
-    "LONGITUDE": -0.00055,
+    "LONGITUDE": -0.00054,
     "MMSI": 235021489,
     "NAME": "SOPHIA D",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-09 09:19:49 GMT",
+    "TIME": "2026-12-09 10:18:50 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-09T08:23:49.786918",
+    "last_seen": "2026-12-09T09:20:19.073384",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-09T09:20:19.073384"
+  "last_seen": "2026-12-09T10:19:01.907915"
 }
