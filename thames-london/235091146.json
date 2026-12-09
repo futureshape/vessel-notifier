@@ -370,32 +370,33 @@
     "2026-10-30",
     "2026-11-01",
     "2026-11-04",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-09"
   ],
   "last_full_data": {
     "A": 9,
     "B": 4,
     "C": 3,
     "CALLSIGN": "2FGV4",
-    "COG": 343.1,
+    "COG": 239.7,
     "D": 2,
     "DEST": "RAINHAM COLD HARBOUR",
     "DRAUGHT": 1.8,
     "ETA": "00-00 24:60",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49541,
-    "LONGITUDE": 0.02523,
+    "LATITUDE": 51.49687,
+    "LONGITUDE": 0.03064,
     "MMSI": 235091146,
     "NAME": "SWS ESSEX",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 2.9,
-    "TIME": "2026-12-04 09:16:55 GMT",
+    "SOG": 7.4,
+    "TIME": "2026-12-09 09:20:05 GMT",
     "TYPE": 59,
-    "last_seen": "2026-12-04T08:19:28.834799",
+    "last_seen": "2026-12-04T09:17:02.997875",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-04T09:17:02.997875"
+  "last_seen": "2026-12-09T09:20:19.079145"
 }
