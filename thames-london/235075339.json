@@ -92,12 +92,12 @@
     "B": 8,
     "C": 2,
     "CALLSIGN": "2CSG7",
-    "COG": 280,
+    "COG": 102.4,
     "D": 7,
     "DEST": "GBLON",
     "DRAUGHT": 2.2,
     "ETA": "12-08 20:00",
-    "HEADING": 214,
+    "HEADING": 212,
     "IMO": 9570905,
     "LATITUDE": 51.48754,
     "LONGITUDE": -0.00095,
@@ -106,11 +106,11 @@
     "NAVSTAT": 5,
     "PAC": 1,
     "ROT": 0,
-    "SOG": 0,
-    "TIME": "2026-12-10 10:16:40 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-10 11:16:40 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-10T09:19:53.118816",
+    "last_seen": "2026-12-10T10:19:03.172992",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-10T10:19:03.172992"
+  "last_seen": "2026-12-10T11:17:27.211658"
 }

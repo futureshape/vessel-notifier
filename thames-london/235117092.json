@@ -13,10 +13,10 @@
   "last_full_data": {
     "A": 4,
     "B": 11,
-    "C": 3,
+    "C": 1,
     "CALLSIGN": "2JMF3",
-    "COG": 220.3,
-    "D": 1,
+    "COG": 294.2,
+    "D": 3,
     "DEST": "THAMES",
     "DRAUGHT": 2.1,
     "ETA": "09-23 22:00",
@@ -27,13 +27,13 @@
     "MMSI": 235117092,
     "NAME": "ILLYRIA",
     "NAVSTAT": 0,
-    "PAC": 1,
+    "PAC": 0,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-10 10:18:36 GMT",
+    "TIME": "2026-12-10 11:17:07 GMT",
     "TYPE": 90,
-    "last_seen": "2026-12-09T14:19:23.153697",
+    "last_seen": "2026-12-10T10:19:03.179894",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-10T10:19:03.179894"
+  "last_seen": "2026-12-10T11:17:27.213540"
 }
