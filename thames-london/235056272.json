@@ -822,21 +822,21 @@
     "D": 3,
     "DEST": "",
     "DRAUGHT": 0,
-    "ETA": "04-29 17:31",
+    "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49838,
-    "LONGITUDE": -0.1211,
+    "LATITUDE": 51.49837,
+    "LONGITUDE": -0.12109,
     "MMSI": 235056272,
     "NAME": "SARPEDON",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-10 13:19:20 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-10 13:55:50 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-10T12:25:37.171766",
+    "last_seen": "2026-12-10T13:19:39.863190",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-10T13:19:39.863190"
+  "last_seen": "2026-12-10T14:19:53.797592"
 }

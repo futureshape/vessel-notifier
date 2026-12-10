@@ -1,0 +1,40 @@
+{
+  "dates_seen": [
+    "2026-12-10"
+  ],
+  "last_full_data": {
+    "A": 0,
+    "B": 0,
+    "C": 0,
+    "CALLSIGN": "FBAO",
+    "COG": 165.4,
+    "D": 0,
+    "DEST": "",
+    "DRAUGHT": 0,
+    "ETA": "00-00 24:60",
+    "HEADING": 511,
+    "IMO": 0,
+    "LATITUDE": 51.49788,
+    "LONGITUDE": -0.00391,
+    "MMSI": 228794000,
+    "NAME": "FRENCH WARSHIP",
+    "NAVSTAT": 0,
+    "PAC": 1,
+    "ROT": 128,
+    "SOG": 8.4,
+    "TIME": "2026-12-10 14:19:42 GMT",
+    "TYPE": 51,
+    "last_seen": null,
+    "received_by_stations": [
+      2103,
+      2648,
+      2665,
+      3129,
+      3416,
+      3811,
+      3999,
+      4477
+    ]
+  },
+  "last_seen": "2026-12-10T14:19:54.706152"
+}
