@@ -76,7 +76,7 @@
     "B": 23,
     "C": 7,
     "CALLSIGN": "MSWN8",
-    "COG": 238.2,
+    "COG": 250.5,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1.2,
@@ -84,17 +84,17 @@
     "HEADING": 134,
     "IMO": 1079321,
     "LATITUDE": 51.50448,
-    "LONGITUDE": 0.01097,
+    "LONGITUDE": 0.01108,
     "MMSI": 232063999,
     "NAME": "LIGHTNING CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 0,
-    "SOG": 0.1,
-    "TIME": "2026-12-11 15:17:37 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-11 16:19:27 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-11T14:19:22.793913",
+    "last_seen": "2026-12-11T15:17:58.335150",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-11T15:17:58.335150"
+  "last_seen": "2026-12-11T16:19:55.798708"
 }
