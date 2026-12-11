@@ -141,32 +141,25 @@
     "B": 10,
     "C": 4,
     "CALLSIGN": "MQGX7",
-    "COG": 180.2,
+    "COG": 204.7,
     "D": 1,
     "DEST": "THAMES",
     "DRAUGHT": 2,
     "ETA": "00-00 24:60",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49632,
-    "LONGITUDE": -0.12197,
+    "LATITUDE": 51.48533,
+    "LONGITUDE": -0.14859,
     "MMSI": 235108388,
     "NAME": "PROGRESS",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 1.8,
-    "TIME": "2026-12-11 12:24:06 GMT",
+    "SOG": 0.2,
+    "TIME": "2026-12-11 13:18:07 GMT",
     "TYPE": 90,
-    "last_seen": "2026-01-31T01:46:34.101489",
-    "received_by_stations": [
-      2103,
-      2648,
-      3129,
-      3154,
-      3999,
-      4477
-    ]
+    "last_seen": "2026-12-11T12:24:22.001289",
+    "received_by_stations": []
   },
-  "last_seen": "2026-12-11T12:24:22.001289"
+  "last_seen": "2026-12-11T13:18:26.121076"
 }
