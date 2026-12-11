@@ -284,32 +284,33 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "last_full_data": {
     "A": 5,
     "B": 10,
     "C": 2,
     "CALLSIGN": "MYZU9",
-    "COG": 246.4,
+    "COG": 184.8,
     "D": 3,
     "DEST": "VIC DOCK BUOY",
     "DRAUGHT": 2,
     "ETA": "05-16 14:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49857,
-    "LONGITUDE": 0.03707,
+    "LATITUDE": 51.50146,
+    "LONGITUDE": 0.01469,
     "MMSI": 232004562,
     "NAME": "ASSASSIN",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-10 10:18:37 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-11 06:28:41 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-10T09:19:53.127672",
+    "last_seen": "2026-12-10T10:19:03.180948",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-10T10:19:03.180948"
+  "last_seen": "2026-12-11T06:29:06.683872"
 }
