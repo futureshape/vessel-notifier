@@ -780,32 +780,33 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "last_full_data": {
     "A": 19,
     "B": 21,
     "C": 3,
     "CALLSIGN": "MOWK6",
-    "COG": 103.5,
+    "COG": 0,
     "D": 6,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "08-21 15:45",
-    "HEADING": 105,
+    "HEADING": 290,
     "IMO": 9997256,
-    "LATITUDE": 51.50773,
-    "LONGITUDE": -0.09033,
+    "LATITUDE": 51.50728,
+    "LONGITUDE": 0.00609,
     "MMSI": 232053783,
     "NAME": "MARS CLIPPER",
-    "NAVSTAT": 0,
+    "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
-    "SOG": 9.2,
-    "TIME": "2026-12-10 22:16:50 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-11 04:20:55 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-10T21:16:43.490903",
+    "last_seen": "2026-12-10T22:17:19.328476",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-10T22:17:19.328476"
+  "last_seen": "2026-12-11T04:20:59.281779"
 }
