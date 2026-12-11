@@ -1,31 +1,32 @@
 {
   "dates_seen": [
-    "2026-11-24"
+    "2026-11-24",
+    "2026-12-11"
   ],
   "last_full_data": {
     "A": 2,
     "B": 9,
     "C": 2,
     "CALLSIGN": "MTYC6",
-    "COG": 0,
+    "COG": 359.6,
     "D": 1,
     "DEST": "",
     "DRAUGHT": 1.6,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.48799,
-    "LONGITUDE": -0.12454,
+    "LATITUDE": 51.48797,
+    "LONGITUDE": -0.12388,
     "MMSI": 232069025,
     "NAME": "THE LONDON DUCK",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
     "SOG": 0.1,
-    "TIME": "2026-11-24 11:13:33 GMT",
+    "TIME": "2026-12-11 09:51:31 GMT",
     "TYPE": 69,
-    "last_seen": "2026-11-24T10:14:57.549943",
+    "last_seen": "2026-11-24T11:15:05.292276",
     "received_by_stations": []
   },
-  "last_seen": "2026-11-24T11:15:05.292276"
+  "last_seen": "2026-12-11T10:18:22.045978"
 }
