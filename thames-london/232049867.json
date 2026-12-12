@@ -118,32 +118,33 @@
     "2026-11-15",
     "2026-11-24",
     "2026-12-04",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-12"
   ],
   "last_full_data": {
     "A": 16,
     "B": 16,
     "C": 5,
     "CALLSIGN": "MOEN3",
-    "COG": 216.6,
+    "COG": 325.9,
     "D": 7,
     "DEST": "HARBOUR TOWAGE",
     "DRAUGHT": 6.1,
     "ETA": "12-31 22:00",
-    "HEADING": 308,
+    "HEADING": 111,
     "IMO": 0,
-    "LATITUDE": 51.4961,
-    "LONGITUDE": 0.02265,
+    "LATITUDE": 51.49573,
+    "LONGITUDE": 0.02326,
     "MMSI": 232049867,
     "NAME": "VB PETER",
     "NAVSTAT": 0,
     "PAC": 1,
-    "ROT": -127,
-    "SOG": 0.7,
-    "TIME": "2026-12-09 10:18:56 GMT",
+    "ROT": 0,
+    "SOG": 0,
+    "TIME": "2026-12-12 13:15:35 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-04T21:14:15.737991",
+    "last_seen": "2026-12-09T10:19:01.912194",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-09T10:19:01.912194"
+  "last_seen": "2026-12-12T13:16:02.929847"
 }
