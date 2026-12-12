@@ -93,32 +93,33 @@
     "2026-12-08",
     "2026-12-09",
     "2026-12-10",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-12"
   ],
   "last_full_data": {
     "A": 7,
     "B": 36,
     "C": 5,
     "CALLSIGN": "ZCTD5",
-    "COG": 30.8,
+    "COG": 23,
     "D": 4,
     "DEST": "CANARY WHARF",
     "DRAUGHT": 2.8,
     "ETA": "09-02 12:07",
-    "HEADING": 95,
+    "HEADING": 94,
     "IMO": 9446922,
-    "LATITUDE": 51.50051,
-    "LONGITUDE": -0.01376,
+    "LATITUDE": 51.50096,
+    "LONGITUDE": -0.0131,
     "MMSI": 319774000,
     "NAME": "LATITUDE",
     "NAVSTAT": 5,
     "PAC": 0,
-    "ROT": -3,
+    "ROT": 10,
     "SOG": 0,
-    "TIME": "2026-12-11 23:15:25 GMT",
+    "TIME": "2026-12-12 00:39:26 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-11T22:17:25.156948",
+    "last_seen": "2026-12-11T23:16:45.227730",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-11T23:16:45.227730"
+  "last_seen": "2026-12-12T00:40:15.762432"
 }
