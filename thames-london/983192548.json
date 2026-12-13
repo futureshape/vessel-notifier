@@ -22,7 +22,7 @@
     "B": 7,
     "C": 1,
     "CALLSIGN": "",
-    "COG": 172.5,
+    "COG": 360,
     "D": 2,
     "DEST": "",
     "DRAUGHT": 0,
@@ -30,17 +30,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50351,
-    "LONGITUDE": -0.07159,
+    "LONGITUDE": -0.0715,
     "MMSI": 983192548,
     "NAME": "LIMO",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.5,
-    "TIME": "2026-12-13 01:22:17 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-13 02:20:02 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-13T00:44:18.709985",
+    "last_seen": "2026-12-13T01:22:28.592414",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-13T01:22:28.592414"
+  "last_seen": "2026-12-13T02:24:22.920477"
 }
