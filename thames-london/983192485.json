@@ -1,6 +1,7 @@
 {
   "dates_seen": [
-    "2026-12-12"
+    "2026-12-12",
+    "2026-12-13"
   ],
   "last_full_data": {
     "A": 0,
@@ -14,18 +15,18 @@
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50348,
-    "LONGITUDE": -0.07096,
+    "LATITUDE": 51.50381,
+    "LONGITUDE": -0.07194,
     "MMSI": 983192485,
     "NAME": "TT BRAVO EUGENIA RB0",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-12 09:54:57 GMT",
+    "SOG": 0.2,
+    "TIME": "2026-12-13 13:13:36 GMT",
     "TYPE": 37,
-    "last_seen": null,
+    "last_seen": "2026-12-12T10:16:12.303276",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-12T10:16:12.303276"
+  "last_seen": "2026-12-13T13:16:00.123815"
 }
