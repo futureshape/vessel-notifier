@@ -1,32 +1,33 @@
 {
   "dates_seen": [
     "2026-11-28",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-13"
   ],
   "last_full_data": {
     "A": 3,
     "B": 9,
     "C": 2,
     "CALLSIGN": "2EJR4",
-    "COG": 117,
+    "COG": 301,
     "D": 5,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "04-29 17:31",
-    "HEADING": 115,
+    "HEADING": 300,
     "IMO": 0,
-    "LATITUDE": 51.48574,
-    "LONGITUDE": -0.01988,
+    "LATITUDE": 51.48672,
+    "LONGITUDE": -0.02202,
     "MMSI": 235075696,
     "NAME": "KEW",
     "NAVSTAT": 0,
     "PAC": 0,
-    "ROT": 17,
-    "SOG": 14.4,
-    "TIME": "2026-12-07 21:13:52 GMT",
+    "ROT": 23,
+    "SOG": 11.1,
+    "TIME": "2026-12-13 11:15:22 GMT",
     "TYPE": 53,
-    "last_seen": "2026-12-07T20:15:29.204221",
+    "last_seen": "2026-12-07T21:14:06.845920",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-07T21:14:06.845920"
+  "last_seen": "2026-12-13T11:15:35.981837"
 }

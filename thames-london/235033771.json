@@ -197,32 +197,33 @@
     "2026-11-08",
     "2026-11-12",
     "2026-11-27",
-    "2026-12-09"
+    "2026-12-09",
+    "2026-12-13"
   ],
   "last_full_data": {
     "A": 9,
     "B": 9,
     "C": 2,
     "CALLSIGN": "MQGB6",
-    "COG": 260,
+    "COG": 360,
     "D": 2,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
-    "HEADING": 247,
+    "HEADING": 250,
     "IMO": 0,
-    "LATITUDE": 51.48287,
-    "LONGITUDE": -0.16452,
+    "LATITUDE": 51.48301,
+    "LONGITUDE": -0.16487,
     "MMSI": 235033771,
     "NAME": "SIGRID OF CHELSEA",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 1.9,
-    "TIME": "2026-12-09 19:06:34 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-13 10:57:37 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-09T18:19:44.430610",
+    "last_seen": "2026-12-09T19:14:26.293666",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-09T19:14:26.293666"
+  "last_seen": "2026-12-13T11:15:35.971589"
 }
