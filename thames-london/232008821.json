@@ -853,32 +853,33 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "last_full_data": {
     "A": 7,
     "B": 25,
     "C": 5,
     "CALLSIGN": "MBFP9",
-    "COG": 270.2,
+    "COG": 360,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.51056,
-    "LONGITUDE": -0.10389,
+    "LATITUDE": 51.50717,
+    "LONGITUDE": 0.00735,
     "MMSI": 232008821,
     "NAME": "JUPITER CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 7.4,
-    "TIME": "2026-12-13 23:15:19 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-14 00:43:50 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-13T22:16:09.155958",
+    "last_seen": "2026-12-13T23:15:41.012936",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-13T23:15:41.012936"
+  "last_seen": "2026-12-14T00:44:23.764458"
 }

@@ -21,32 +21,33 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-14"
   ],
   "last_full_data": {
     "A": 73,
     "B": 36,
     "C": 7,
     "CALLSIGN": "ZGIL4",
-    "COG": 279.7,
+    "COG": 48.7,
     "D": 7,
     "DEST": "GB LON",
     "DRAUGHT": 4,
     "ETA": "05-12 10:00",
-    "HEADING": 122,
+    "HEADING": 126,
     "IMO": 1012921,
-    "LATITUDE": 51.50359,
-    "LONGITUDE": -0.07149,
+    "LATITUDE": 51.50367,
+    "LONGITUDE": -0.07148,
     "MMSI": 319156800,
     "NAME": "BRAVO EUGENIA",
     "NAVSTAT": 5,
     "PAC": 1,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-13 23:14:47 GMT",
+    "TIME": "2026-12-14 00:41:47 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-13T22:16:09.147925",
+    "last_seen": "2026-12-13T23:15:41.013948",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-13T23:15:41.013948"
+  "last_seen": "2026-12-14T00:44:23.760209"
 }
