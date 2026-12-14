@@ -783,12 +783,12 @@
     "B": 15,
     "C": 6,
     "CALLSIGN": "MPKF9",
-    "COG": 41.9,
+    "COG": 6.7,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 2,
     "ETA": "07-10 22:00",
-    "HEADING": 271,
+    "HEADING": 275,
     "IMO": 1022237,
     "LATITUDE": 51.49453,
     "LONGITUDE": 0.02615,
@@ -796,12 +796,12 @@
     "NAME": "REBELLE 1",
     "NAVSTAT": 5,
     "PAC": 1,
-    "ROT": -126,
-    "SOG": 0.1,
-    "TIME": "2026-12-14 02:25:24 GMT",
+    "ROT": 4,
+    "SOG": 0,
+    "TIME": "2026-12-14 03:22:25 GMT",
     "TYPE": 1,
-    "last_seen": "2026-12-14T01:24:29.555692",
+    "last_seen": "2026-12-14T02:25:40.672549",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-14T02:25:40.672549"
+  "last_seen": "2026-12-14T03:24:09.177018"
 }
