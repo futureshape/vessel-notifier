@@ -375,7 +375,7 @@
     "B": 0,
     "C": 0,
     "CALLSIGN": "MNGN9",
-    "COG": 360,
+    "COG": 288.1,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
@@ -383,17 +383,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50251,
-    "LONGITUDE": -0.05863,
+    "LONGITUDE": -0.05862,
     "MMSI": 232046427,
     "NAME": "TIM RUPRECHT",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-14 17:14:54 GMT",
+    "SOG": 0.2,
+    "TIME": "2026-12-14 18:17:53 GMT",
     "TYPE": 55,
-    "last_seen": "2026-12-14T16:19:52.272784",
+    "last_seen": "2026-12-14T17:16:59.735986",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-14T17:16:59.735986"
+  "last_seen": "2026-12-14T18:19:20.137436"
 }

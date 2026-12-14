@@ -331,21 +331,21 @@
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 0,
-    "ETA": "04-29 17:31",
+    "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50834,
-    "LONGITUDE": -0.08504,
+    "LATITUDE": 51.5083,
+    "LONGITUDE": -0.08498,
     "MMSI": 235055376,
     "NAME": "REVELRY",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.2,
-    "TIME": "2026-12-14 16:19:33 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-14 18:19:08 GMT",
     "TYPE": 99,
-    "last_seen": "2026-12-12T22:16:09.984455",
+    "last_seen": "2026-12-14T16:19:52.276146",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-14T16:19:52.276146"
+  "last_seen": "2026-12-14T18:19:20.133302"
 }
