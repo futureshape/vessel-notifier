@@ -249,7 +249,7 @@
     "B": 0,
     "C": 0,
     "CALLSIGN": "MLD03",
-    "COG": 360,
+    "COG": 215.2,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
@@ -257,17 +257,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50268,
-    "LONGITUDE": -0.05793,
+    "LONGITUDE": -0.05792,
     "MMSI": 232041097,
     "NAME": "GABRIEL FRANKS 3",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-14 20:16:01 GMT",
+    "SOG": 0.4,
+    "TIME": "2026-12-14 21:16:00 GMT",
     "TYPE": 55,
-    "last_seen": "2026-12-14T19:15:28.022610",
+    "last_seen": "2026-12-14T20:17:24.792859",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-14T20:17:24.792859"
+  "last_seen": "2026-12-14T21:16:41.988755"
 }
