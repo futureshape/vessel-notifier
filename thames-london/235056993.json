@@ -773,7 +773,7 @@
     "B": 8,
     "C": 2,
     "CALLSIGN": "MVMD2",
-    "COG": 360,
+    "COG": 299.6,
     "D": 7,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -781,17 +781,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.5074,
-    "LONGITUDE": 0.00634,
+    "LONGITUDE": 0.00633,
     "MMSI": 235056993,
     "NAME": "CYCLONE CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-14 19:15:06 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-14 20:16:57 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-14T18:19:20.142328",
+    "last_seen": "2026-12-14T19:15:28.026287",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-14T19:15:28.026287"
+  "last_seen": "2026-12-14T20:17:24.797797"
 }
