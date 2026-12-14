@@ -14,31 +14,25 @@
     "B": 4,
     "C": 1,
     "CALLSIGN": "MDYD9",
-    "COG": 141.7,
+    "COG": 281.8,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "12-17 15:30",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50289,
-    "LONGITUDE": 0.009,
+    "LATITUDE": 51.50722,
+    "LONGITUDE": 0.00713,
     "MMSI": 235001996,
     "NAME": "PREDATOR 3",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 7.8,
-    "TIME": "2026-12-14 05:21:02 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-14 06:38:32 GMT",
     "TYPE": 60,
-    "last_seen": "2026-07-24T11:44:49.012979",
-    "received_by_stations": [
-      2103,
-      2648,
-      3129,
-      3999,
-      4477
-    ]
+    "last_seen": "2026-12-14T05:21:11.351146",
+    "received_by_stations": []
   },
-  "last_seen": "2026-12-14T05:21:11.351146"
+  "last_seen": "2026-12-14T06:38:54.688964"
 }
