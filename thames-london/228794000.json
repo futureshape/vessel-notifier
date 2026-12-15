@@ -1,6 +1,7 @@
 {
   "dates_seen": [
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-15"
   ],
   "last_full_data": {
     "A": 0,
@@ -11,21 +12,21 @@
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
-    "ETA": "08-21 15:45",
+    "ETA": "00-00 24:60",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50676,
-    "LONGITUDE": -0.08142,
+    "LATITUDE": 51.50674,
+    "LONGITUDE": -0.08139,
     "MMSI": 228794000,
     "NAME": "FRENCH WARSHIP",
     "NAVSTAT": 5,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0.1,
-    "TIME": "2026-12-10 15:57:46 GMT",
+    "TIME": "2026-12-15 09:18:23 GMT",
     "TYPE": 51,
-    "last_seen": "2026-12-10T15:17:26.018631",
+    "last_seen": "2026-12-10T16:18:03.651280",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-10T16:18:03.651280"
+  "last_seen": "2026-12-15T09:20:43.864177"
 }
