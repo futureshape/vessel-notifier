@@ -841,21 +841,21 @@
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
-    "ETA": "00-00 00:00",
+    "ETA": "04-29 17:31",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50707,
-    "LONGITUDE": 0.0076,
+    "LATITUDE": 51.50708,
+    "LONGITUDE": 0.00761,
     "MMSI": 235056991,
     "NAME": "METEOR CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-16 04:15:38 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-16 05:13:48 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-16T03:15:31.015250",
+    "last_seen": "2026-12-16T04:15:52.975560",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-16T04:15:52.975560"
+  "last_seen": "2026-12-16T05:14:04.695535"
 }
