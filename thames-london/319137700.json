@@ -7,32 +7,25 @@
     "B": 40,
     "C": 7,
     "CALLSIGN": "ZGHR5",
-    "COG": 275.2,
+    "COG": 214.3,
     "D": 3,
     "DEST": "UKLON",
     "DRAUGHT": 2.9,
     "ETA": "11-16 15:30",
-    "HEADING": 275,
+    "HEADING": 127,
     "IMO": 8976009,
-    "LATITUDE": 51.48516,
-    "LONGITUDE": -0.01542,
+    "LATITUDE": 51.5037,
+    "LONGITUDE": -0.07134,
     "MMSI": 319137700,
     "NAME": "MOSAIQUE",
-    "NAVSTAT": 0,
+    "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
-    "SOG": 8.5,
-    "TIME": "2026-12-16 16:13:08 GMT",
+    "SOG": 0.2,
+    "TIME": "2026-12-16 17:10:46 GMT",
     "TYPE": 37,
-    "last_seen": null,
-    "received_by_stations": [
-      2103,
-      2648,
-      2665,
-      3129,
-      3999,
-      4477
-    ]
+    "last_seen": "2026-12-16T16:13:33.537544",
+    "received_by_stations": []
   },
-  "last_seen": "2026-12-16T16:13:33.537544"
+  "last_seen": "2026-12-16T17:12:23.442549"
 }
