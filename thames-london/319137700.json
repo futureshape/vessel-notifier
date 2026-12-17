@@ -1,6 +1,7 @@
 {
   "dates_seen": [
-    "2026-12-16"
+    "2026-12-16",
+    "2026-12-17"
   ],
   "last_full_data": {
     "A": 10,
@@ -12,20 +13,20 @@
     "DEST": "UKLON",
     "DRAUGHT": 2.9,
     "ETA": "11-16 15:30",
-    "HEADING": 120,
+    "HEADING": 123,
     "IMO": 8976009,
-    "LATITUDE": 51.50364,
-    "LONGITUDE": -0.07123,
+    "LATITUDE": 51.50361,
+    "LONGITUDE": -0.07134,
     "MMSI": 319137700,
     "NAME": "MOSAIQUE",
     "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-16 23:10:44 GMT",
+    "TIME": "2026-12-17 00:28:46 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-16T22:12:25.349416",
+    "last_seen": "2026-12-16T23:12:30.581693",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-16T23:12:30.581693"
+  "last_seen": "2026-12-17T00:31:29.710136"
 }
