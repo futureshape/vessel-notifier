@@ -63,32 +63,33 @@
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
-    "2026-12-13"
+    "2026-12-13",
+    "2026-12-17"
   ],
   "last_full_data": {
     "A": 7,
     "B": 32,
     "C": 1,
     "CALLSIGN": "MPFUA",
-    "COG": 10.7,
+    "COG": 132.6,
     "D": 4,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49255,
-    "LONGITUDE": -0.1243,
+    "LATITUDE": 51.4919,
+    "LONGITUDE": -0.12458,
     "MMSI": 235057669,
     "NAME": "CLIFTON CASTLE",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.2,
-    "TIME": "2026-12-13 00:34:53 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-17 12:17:20 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-12T23:15:06.333709",
+    "last_seen": "2026-12-13T00:44:18.705318",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-13T00:44:18.705318"
+  "last_seen": "2026-12-17T12:17:50.389533"
 }
