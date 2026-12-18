@@ -373,20 +373,20 @@
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
-    "HEADING": 511,
+    "HEADING": 263,
     "IMO": 0,
-    "LATITUDE": 51.49553,
-    "LONGITUDE": 0.03735,
+    "LATITUDE": 51.49551,
+    "LONGITUDE": 0.03749,
     "MMSI": 232051955,
     "NAME": "BANDIT",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-18 11:10:59 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-18 12:16:59 GMT",
     "TYPE": 53,
-    "last_seen": "2026-12-18T10:13:48.151810",
+    "last_seen": "2026-12-18T11:13:14.358791",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-18T11:13:14.358791"
+  "last_seen": "2026-12-18T12:18:37.469745"
 }
