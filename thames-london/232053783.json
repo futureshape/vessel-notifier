@@ -795,14 +795,14 @@
     "B": 23,
     "C": 5,
     "CALLSIGN": "MOWK6",
-    "COG": 90,
+    "COG": 150.5,
     "D": 4,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "08-21 15:45",
     "HEADING": 511,
     "IMO": 9997256,
-    "LATITUDE": 51.50725,
+    "LATITUDE": 51.50723,
     "LONGITUDE": 0.00671,
     "MMSI": 232053783,
     "NAME": "MARS CLIPPER",
@@ -810,10 +810,10 @@
     "PAC": 0,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-18 14:15:13 GMT",
+    "TIME": "2026-12-18 15:12:54 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-18T13:13:52.612114",
+    "last_seen": "2026-12-18T14:15:20.176260",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-18T14:15:20.176260"
+  "last_seen": "2026-12-18T15:13:17.321340"
 }
