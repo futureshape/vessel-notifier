@@ -904,21 +904,21 @@
     "D": 1,
     "DEST": "",
     "DRAUGHT": 0,
-    "ETA": "08-21 15:45",
+    "ETA": "00-00 24:60",
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.49306,
-    "LONGITUDE": -0.12239,
+    "LONGITUDE": -0.12241,
     "MMSI": 232038663,
     "NAME": "TANNER",
     "NAVSTAT": 15,
     "PAC": 1,
-    "ROT": -124,
-    "SOG": 0,
-    "TIME": "2026-12-18 05:13:39 GMT",
+    "ROT": -110,
+    "SOG": 0.1,
+    "TIME": "2026-12-18 06:21:25 GMT",
     "TYPE": 51,
-    "last_seen": "2026-12-18T04:16:03.409899",
+    "last_seen": "2026-12-18T05:13:57.182216",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-18T05:13:57.182216"
+  "last_seen": "2026-12-18T06:21:30.028932"
 }
