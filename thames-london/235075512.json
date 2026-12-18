@@ -296,7 +296,7 @@
     "B": 8,
     "C": 2,
     "CALLSIGN": "2CTA3",
-    "COG": 360,
+    "COG": 57,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -304,17 +304,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50723,
-    "LONGITUDE": 0.00785,
+    "LONGITUDE": 0.0079,
     "MMSI": 235075512,
     "NAME": "SIBERIAN",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-18 06:21:11 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-18 07:16:12 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-16T18:15:48.457856",
+    "last_seen": "2026-12-18T06:21:30.043839",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-18T06:21:30.043839"
+  "last_seen": "2026-12-18T07:16:50.118728"
 }
