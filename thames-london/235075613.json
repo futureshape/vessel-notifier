@@ -8,28 +8,25 @@
     "B": 4,
     "C": 2,
     "CALLSIGN": "MYIJ2",
-    "COG": 15.2,
+    "COG": 138.1,
     "D": 2,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.47519,
-    "LONGITUDE": -0.1782,
+    "LATITUDE": 51.50232,
+    "LONGITUDE": 0.01064,
     "MMSI": 235075613,
     "NAME": "PACHELBEL",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 10.5,
-    "TIME": "2026-12-19 10:12:26 GMT",
+    "SOG": 10.8,
+    "TIME": "2026-12-19 11:11:26 GMT",
     "TYPE": 37,
-    "last_seen": "2026-08-29T12:27:22.532890",
-    "received_by_stations": [
-      2103,
-      2648
-    ]
+    "last_seen": "2026-12-19T10:12:33.187418",
+    "received_by_stations": []
   },
-  "last_seen": "2026-12-19T10:12:33.187418"
+  "last_seen": "2026-12-19T11:12:18.442116"
 }
