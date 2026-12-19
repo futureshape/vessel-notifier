@@ -1,31 +1,32 @@
 {
   "dates_seen": [
-    "2026-12-15"
+    "2026-12-15",
+    "2026-12-19"
   ],
   "last_full_data": {
     "A": 0,
     "B": 0,
     "C": 0,
     "CALLSIGN": "MUAJ5",
-    "COG": 242.7,
+    "COG": 17.7,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.4454,
-    "LONGITUDE": -0.32254,
+    "LATITUDE": 51.47746,
+    "LONGITUDE": -0.17742,
     "MMSI": 232069503,
     "NAME": "TENAX KIN",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 6.2,
-    "TIME": "2026-12-15 17:15:44 GMT",
+    "SOG": 11.8,
+    "TIME": "2026-12-19 10:12:12 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-15T16:20:34.915261",
+    "last_seen": "2026-12-15T17:16:23.801185",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-15T17:16:23.801185"
+  "last_seen": "2026-12-19T10:12:33.187798"
 }
