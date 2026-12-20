@@ -588,7 +588,7 @@
     "B": 10,
     "C": 4,
     "CALLSIGN": "MWCD6",
-    "COG": 58.4,
+    "COG": 196.9,
     "D": 1,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -596,17 +596,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50706,
-    "LONGITUDE": 0.00817,
+    "LONGITUDE": 0.00816,
     "MMSI": 235053184,
     "NAME": "STORM CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-20 21:14:17 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-20 22:16:16 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-20T20:17:45.228529",
+    "last_seen": "2026-12-20T21:14:50.293155",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-20T21:14:50.293155"
+  "last_seen": "2026-12-20T22:16:30.121160"
 }
