@@ -126,32 +126,33 @@
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "last_full_data": {
     "A": 16,
     "B": 24,
     "C": 5,
     "CALLSIGN": "MTAO5",
-    "COG": 62.4,
+    "COG": 0,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 0,
     "ETA": "08-21 15:45",
-    "HEADING": 286,
+    "HEADING": 291,
     "IMO": 1134523,
-    "LATITUDE": 51.50709,
-    "LONGITUDE": 0.00748,
+    "LATITUDE": 51.50713,
+    "LONGITUDE": 0.00664,
     "MMSI": 232064591,
     "NAME": "SATURN CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-19 23:12:00 GMT",
+    "TIME": "2026-12-20 07:14:51 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-19T22:12:17.268101",
+    "last_seen": "2026-12-19T23:12:27.804090",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-19T23:12:27.804090"
+  "last_seen": "2026-12-20T07:15:04.580737"
 }
