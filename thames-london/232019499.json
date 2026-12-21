@@ -841,32 +841,33 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "last_full_data": {
     "A": 7,
     "B": 5,
     "C": 2,
     "CALLSIGN": "MEIW5",
-    "COG": 12.3,
+    "COG": 360,
     "D": 2,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50279,
-    "LONGITUDE": -0.00362,
+    "LATITUDE": 51.50779,
+    "LONGITUDE": 0.00552,
     "MMSI": 232019499,
     "NAME": "VENUS CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 28.5,
-    "TIME": "2026-12-20 23:15:38 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-21 00:37:46 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-20T22:16:30.109164",
+    "last_seen": "2026-12-20T23:15:46.142873",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-20T23:15:46.142873"
+  "last_seen": "2026-12-21T00:38:00.950686"
 }

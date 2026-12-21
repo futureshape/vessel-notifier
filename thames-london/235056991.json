@@ -834,32 +834,33 @@
     "2026-12-17",
     "2026-12-18",
     "2026-12-19",
-    "2026-12-20"
+    "2026-12-20",
+    "2026-12-21"
   ],
   "last_full_data": {
     "A": 28,
     "B": 10,
     "C": 5,
     "CALLSIGN": "VSSF6",
-    "COG": 185.6,
+    "COG": 222,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.48652,
-    "LONGITUDE": -0.12719,
+    "LATITUDE": 51.50236,
+    "LONGITUDE": 0.00912,
     "MMSI": 235056991,
     "NAME": "METEOR CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 1.1,
-    "TIME": "2026-12-20 23:15:42 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-21 00:37:34 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-20T22:16:30.118753",
+    "last_seen": "2026-12-20T23:15:46.135481",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-20T23:15:46.135481"
+  "last_seen": "2026-12-21T00:38:00.955565"
 }
