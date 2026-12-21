@@ -382,21 +382,21 @@
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 2.1,
-    "ETA": "04-29 17:31",
+    "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49449,
-    "LONGITUDE": 0.02768,
+    "LATITUDE": 51.49451,
+    "LONGITUDE": 0.02764,
     "MMSI": 235053647,
     "NAME": "REGAIN",
     "NAVSTAT": 11,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-21 08:21:32 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-21 09:18:53 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-21T07:17:05.303915",
+    "last_seen": "2026-12-21T08:22:02.168659",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-21T08:22:02.168659"
+  "last_seen": "2026-12-21T09:19:11.311837"
 }
