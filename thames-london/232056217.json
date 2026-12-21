@@ -869,7 +869,7 @@
     "B": 16,
     "C": 3,
     "CALLSIGN": "MPPJ2",
-    "COG": 360,
+    "COG": 226.9,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 2,
@@ -877,17 +877,17 @@
     "HEADING": 511,
     "IMO": 1022225,
     "LATITUDE": 51.49453,
-    "LONGITUDE": 0.028,
+    "LONGITUDE": 0.02801,
     "MMSI": 232056217,
     "NAME": "RESOLUTE 1",
     "NAVSTAT": 5,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-21 21:11:12 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-21 22:14:15 GMT",
     "TYPE": 31,
-    "last_seen": "2026-12-21T20:14:45.050779",
+    "last_seen": "2026-12-21T21:13:42.434007",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-21T21:13:42.434007"
+  "last_seen": "2026-12-21T22:14:52.017319"
 }
