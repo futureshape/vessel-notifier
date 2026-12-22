@@ -878,32 +878,33 @@
     "2026-12-18",
     "2026-12-19",
     "2026-12-20",
-    "2026-12-21"
+    "2026-12-21",
+    "2026-12-22"
   ],
   "last_full_data": {
     "A": 23,
     "B": 10,
     "C": 1,
     "CALLSIGN": "MFRL9",
-    "COG": 267.9,
+    "COG": 360,
     "D": 5,
     "DEST": "LDN WLOO",
     "DRAUGHT": 0,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.5104,
-    "LONGITUDE": -0.10728,
+    "LATITUDE": 51.5031,
+    "LONGITUDE": -0.12063,
     "MMSI": 235054667,
     "NAME": "SILVER BONITO",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 8.4,
-    "TIME": "2026-12-21 18:16:04 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-22 10:13:12 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-21T17:13:20.380023",
+    "last_seen": "2026-12-21T18:16:26.738894",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-21T18:16:26.738894"
+  "last_seen": "2026-12-22T10:15:12.819635"
 }
