@@ -904,12 +904,12 @@
     "B": 4,
     "C": 4,
     "CALLSIGN": "MKFI2",
-    "COG": 49.8,
+    "COG": 233.7,
     "D": 1,
     "DEST": "",
     "DRAUGHT": 0,
     "ETA": "08-21 15:45",
-    "HEADING": 187,
+    "HEADING": 188,
     "IMO": 0,
     "LATITUDE": 51.49304,
     "LONGITUDE": -0.12239,
@@ -917,12 +917,12 @@
     "NAME": "TANNER",
     "NAVSTAT": 15,
     "PAC": 1,
-    "ROT": -21,
-    "SOG": 0.1,
-    "TIME": "2026-12-22 14:14:55 GMT",
+    "ROT": 3,
+    "SOG": 0,
+    "TIME": "2026-12-22 15:14:37 GMT",
     "TYPE": 51,
-    "last_seen": "2026-12-22T13:15:45.220702",
+    "last_seen": "2026-12-22T14:14:58.354450",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-22T14:14:58.354450"
+  "last_seen": "2026-12-22T15:14:42.350337"
 }
