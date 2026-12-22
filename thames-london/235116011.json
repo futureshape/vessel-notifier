@@ -34,12 +34,12 @@
     "B": 14,
     "C": 3,
     "CALLSIGN": "2JHR8",
-    "COG": 338.6,
+    "COG": 154.6,
     "D": 9,
     "DEST": "GRAVESENT",
     "DRAUGHT": 2.9,
     "ETA": "11-25 06:00",
-    "HEADING": 64,
+    "HEADING": 65,
     "IMO": 9803742,
     "LATITUDE": 51.49523,
     "LONGITUDE": 0.00029,
@@ -48,11 +48,11 @@
     "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
-    "SOG": 0,
-    "TIME": "2026-12-22 10:12:51 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-22 11:12:54 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-22T09:15:59.794131",
+    "last_seen": "2026-12-22T10:15:12.832087",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-22T10:15:12.832087"
+  "last_seen": "2026-12-22T11:13:37.366749"
 }
