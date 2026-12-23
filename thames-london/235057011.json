@@ -809,32 +809,33 @@
     "2026-12-19",
     "2026-12-20",
     "2026-12-21",
-    "2026-12-22"
+    "2026-12-22",
+    "2026-12-23"
   ],
   "last_full_data": {
     "A": 13,
     "B": 10,
     "C": 4,
     "CALLSIGN": "MRZM2",
-    "COG": 85.6,
+    "COG": 48.4,
     "D": 1,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50466,
-    "LONGITUDE": 0.01079,
+    "LATITUDE": 51.50468,
+    "LONGITUDE": 0.01096,
     "MMSI": 235057011,
     "NAME": "MONSOON CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-22 20:51:01 GMT",
+    "TIME": "2026-12-23 06:22:23 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-22T19:13:11.335928",
+    "last_seen": "2026-12-22T21:12:17.235872",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-22T21:12:17.235872"
+  "last_seen": "2026-12-23T06:22:28.297827"
 }
