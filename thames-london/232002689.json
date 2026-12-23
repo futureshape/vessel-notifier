@@ -33,18 +33,18 @@
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50702,
-    "LONGITUDE": -0.0724,
+    "LATITUDE": 51.50699,
+    "LONGITUDE": -0.07242,
     "MMSI": 232002689,
     "NAME": "FLYING SQUIRREL",
     "NAVSTAT": 15,
-    "PAC": 0,
+    "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-23 08:18:10 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-23 09:15:10 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-23T07:15:51.608089",
+    "last_seen": "2026-12-23T08:18:22.417175",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-23T08:18:22.417175"
+  "last_seen": "2026-12-23T09:15:45.080130"
 }
