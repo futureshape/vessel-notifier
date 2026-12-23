@@ -870,7 +870,7 @@
     "B": 7,
     "C": 3,
     "CALLSIGN": "2ITT4",
-    "COG": 6.2,
+    "COG": 0,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
@@ -878,17 +878,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50732,
-    "LONGITUDE": 0.00664,
+    "LONGITUDE": 0.00663,
     "MMSI": 235112741,
     "NAME": "GALAXY CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-23 14:15:42 GMT",
+    "TIME": "2026-12-23 15:11:53 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-23T13:15:24.519202",
+    "last_seen": "2026-12-23T14:16:05.113954",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-23T14:16:05.113954"
+  "last_seen": "2026-12-23T15:14:24.130518"
 }
