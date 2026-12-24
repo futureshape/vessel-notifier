@@ -118,20 +118,20 @@
     "DEST": "CANARY WHARF",
     "DRAUGHT": 2.8,
     "ETA": "09-02 12:07",
-    "HEADING": 99,
+    "HEADING": 98,
     "IMO": 9446922,
-    "LATITUDE": 51.50183,
-    "LONGITUDE": -0.0131,
+    "LATITUDE": 51.50106,
+    "LONGITUDE": -0.01406,
     "MMSI": 319774000,
     "NAME": "LATITUDE",
     "NAVSTAT": 5,
     "PAC": 0,
-    "ROT": -5,
+    "ROT": 10,
     "SOG": 0,
-    "TIME": "2026-12-24 00:31:45 GMT",
+    "TIME": "2026-12-24 01:13:43 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-23T23:13:52.024473",
+    "last_seen": "2026-12-24T00:31:51.724356",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-24T00:31:51.724356"
+  "last_seen": "2026-12-24T01:15:26.012171"
 }
