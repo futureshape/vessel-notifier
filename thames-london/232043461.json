@@ -756,29 +756,29 @@
     "2026-12-27"
   ],
   "last_full_data": {
-    "A": 20,
-    "B": 18,
-    "C": 1,
+    "A": 19,
+    "B": 19,
+    "C": 7,
     "CALLSIGN": "MMCS9",
-    "COG": 313.3,
-    "D": 7,
+    "COG": 0,
+    "D": 1,
     "DEST": "LONDON",
     "DRAUGHT": 0,
     "ETA": "01-31 00:00",
     "HEADING": 511,
     "IMO": 9963499,
     "LATITUDE": 51.50716,
-    "LONGITUDE": 0.00666,
+    "LONGITUDE": 0.00664,
     "MMSI": 232043461,
     "NAME": "EARTH CLIPPER",
     "NAVSTAT": 0,
     "PAC": 0,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-27 06:20:41 GMT",
+    "TIME": "2026-12-27 07:13:52 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-27T05:14:01.278827",
+    "last_seen": "2026-12-27T06:20:52.380463",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-27T06:20:52.380463"
+  "last_seen": "2026-12-27T07:14:05.714921"
 }
