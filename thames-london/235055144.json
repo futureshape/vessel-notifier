@@ -755,14 +755,14 @@
     "B": 21,
     "C": 1,
     "CALLSIGN": "MSET8",
-    "COG": 0,
+    "COG": 334.6,
     "D": 3,
     "DEST": "LONDON",
     "DRAUGHT": 1,
-    "ETA": "04-29 17:31",
+    "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50406,
+    "LATITUDE": 51.50404,
     "LONGITUDE": -0.0728,
     "MMSI": 235055144,
     "NAME": "EDWARDIAN",
@@ -770,10 +770,10 @@
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-27 05:13:58 GMT",
+    "TIME": "2026-12-27 06:20:47 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-27T04:16:18.723358",
+    "last_seen": "2026-12-27T05:14:01.238927",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-27T05:14:01.238927"
+  "last_seen": "2026-12-27T06:20:52.371935"
 }
