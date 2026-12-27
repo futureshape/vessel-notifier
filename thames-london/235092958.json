@@ -849,7 +849,7 @@
     "B": 33,
     "C": 10,
     "CALLSIGN": "2FON2",
-    "COG": 105.9,
+    "COG": 0,
     "D": 5,
     "DEST": "LONDON",
     "DRAUGHT": 2,
@@ -857,17 +857,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50118,
-    "LONGITUDE": -0.06087,
+    "LONGITUDE": -0.06085,
     "MMSI": 235092958,
     "NAME": "MILLENNIUM DIAMOND",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-27 08:16:17 GMT",
+    "TIME": "2026-12-27 09:13:47 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-27T07:14:05.709936",
+    "last_seen": "2026-12-27T08:16:44.112795",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-27T08:16:44.112795"
+  "last_seen": "2026-12-27T09:14:06.447784"
 }
