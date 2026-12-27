@@ -358,7 +358,7 @@
     "B": 0,
     "C": 0,
     "CALLSIGN": "MMTU8",
-    "COG": 360,
+    "COG": 127.5,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
@@ -366,17 +366,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.5025,
-    "LONGITUDE": -0.05861,
+    "LONGITUDE": -0.05862,
     "MMSI": 232045194,
     "NAME": "JOHN HARRIOTT V",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.2,
-    "TIME": "2026-12-27 16:11:41 GMT",
+    "SOG": 0.3,
+    "TIME": "2026-12-27 17:11:38 GMT",
     "TYPE": 55,
-    "last_seen": "2026-12-27T15:12:13.207048",
+    "last_seen": "2026-12-27T16:14:21.172217",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-27T16:14:21.172217"
+  "last_seen": "2026-12-27T17:12:49.543496"
 }
