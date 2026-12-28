@@ -137,32 +137,33 @@
     "2026-12-23",
     "2026-12-24",
     "2026-12-25",
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-28"
   ],
   "last_full_data": {
     "A": 17,
     "B": 82,
     "C": 11,
     "CALLSIGN": "GKGF",
-    "COG": 254.3,
+    "COG": 106.8,
     "D": 6,
-    "DEST": "BASSURELLE DA458",
-    "DRAUGHT": 4,
-    "ETA": "12-27 07:00",
+    "DEST": "CHARLTON",
+    "DRAUGHT": 6.2,
+    "ETA": "12-28 02:30",
     "HEADING": 106,
     "IMO": 8806058,
-    "LATITUDE": 51.49541,
+    "LATITUDE": 51.49543,
     "LONGITUDE": 0.02386,
     "MMSI": 233322000,
     "NAME": "CITY OF LONDON",
-    "NAVSTAT": 0,
+    "NAVSTAT": 5,
     "PAC": 1,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-26 18:15:22 GMT",
+    "TIME": "2026-12-28 02:17:45 GMT",
     "TYPE": 33,
-    "last_seen": "2026-12-26T17:12:41.610479",
+    "last_seen": "2026-12-26T18:15:25.671625",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-26T18:15:25.671625"
+  "last_seen": "2026-12-28T02:20:08.115046"
 }
