@@ -244,32 +244,33 @@
     "2026-09-17",
     "2026-09-22",
     "2026-09-24",
-    "2026-10-10"
+    "2026-10-10",
+    "2026-12-28"
   ],
   "last_full_data": {
     "A": 5,
     "B": 4,
     "C": 2,
     "CALLSIGN": "2HLP7",
-    "COG": 52.6,
+    "COG": 2.1,
     "D": 2,
     "DEST": "IMPERIAL WHARF",
     "DRAUGHT": 0.6,
     "ETA": "04-13 21:30",
-    "HEADING": 61,
+    "HEADING": 12,
     "IMO": 0,
-    "LATITUDE": 51.50308,
-    "LONGITUDE": -0.0535,
+    "LATITUDE": 51.50024,
+    "LONGITUDE": -0.02918,
     "MMSI": 235104656,
     "NAME": "THAMES LIMO",
     "NAVSTAT": 9,
     "PAC": 0,
-    "ROT": 127,
-    "SOG": 10.8,
-    "TIME": "2026-10-10 13:21:30 GMT",
+    "ROT": 0,
+    "SOG": 28.4,
+    "TIME": "2026-12-28 14:16:27 GMT",
     "TYPE": 60,
-    "last_seen": "2026-09-24T15:23:10.415893",
+    "last_seen": "2026-10-10T13:21:56.784567",
     "received_by_stations": []
   },
-  "last_seen": "2026-10-10T13:21:56.784567"
+  "last_seen": "2026-12-28T14:16:40.712114"
 }
