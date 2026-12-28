@@ -833,18 +833,18 @@
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50921,
-    "LONGITUDE": -0.11351,
+    "LATITUDE": 51.5092,
+    "LONGITUDE": -0.11349,
     "MMSI": 235056272,
     "NAME": "SARPEDON",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-28 08:20:49 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-28 09:19:28 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-23T13:15:24.509261",
+    "last_seen": "2026-12-28T08:21:20.043184",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-28T08:21:20.043184"
+  "last_seen": "2026-12-28T09:19:32.193568"
 }
