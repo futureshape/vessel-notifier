@@ -850,14 +850,14 @@
     "B": 33,
     "C": 10,
     "CALLSIGN": "2FON2",
-    "COG": 250,
+    "COG": 0,
     "D": 5,
     "DEST": "LONDON",
     "DRAUGHT": 2,
-    "ETA": "00-00 00:00",
+    "ETA": "04-29 17:31",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50121,
+    "LATITUDE": 51.50118,
     "LONGITUDE": -0.06088,
     "MMSI": 235092958,
     "NAME": "MILLENNIUM DIAMOND",
@@ -865,10 +865,10 @@
     "PAC": 1,
     "ROT": 128,
     "SOG": 0,
-    "TIME": "2026-12-28 14:16:13 GMT",
+    "TIME": "2026-12-28 15:14:24 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-28T13:17:18.974204",
+    "last_seen": "2026-12-28T14:16:40.710763",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-28T14:16:40.710763"
+  "last_seen": "2026-12-28T15:14:33.721923"
 }
