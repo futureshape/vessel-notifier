@@ -624,17 +624,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50707,
-    "LONGITUDE": -0.07108,
+    "LONGITUDE": -0.07109,
     "MMSI": 235069936,
     "NAME": "BLUE SKY",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-29 15:15:08 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-29 16:15:09 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-29T14:14:46.515636",
+    "last_seen": "2026-12-29T15:15:37.163568",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-29T15:15:37.163568"
+  "last_seen": "2026-12-29T16:16:17.571810"
 }
