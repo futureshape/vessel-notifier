@@ -716,21 +716,21 @@
     "D": 1,
     "DEST": "",
     "DRAUGHT": 0,
-    "ETA": "04-29 17:31",
+    "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.50993,
-    "LONGITUDE": -0.11706,
+    "LATITUDE": 51.50986,
+    "LONGITUDE": -0.11707,
     "MMSI": 235080605,
     "NAME": "RNLI LIFEBOAT E 07",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-29 13:14:57 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-29 14:14:26 GMT",
     "TYPE": 51,
-    "last_seen": "2026-12-29T12:19:46.646630",
+    "last_seen": "2026-12-29T13:15:09.502122",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-29T13:15:09.502122"
+  "last_seen": "2026-12-29T14:14:46.512061"
 }
