@@ -886,7 +886,7 @@
     "B": 0,
     "C": 0,
     "CALLSIGN": "2ITT5",
-    "COG": 318,
+    "COG": 360,
     "D": 0,
     "DEST": "",
     "DRAUGHT": 0,
@@ -894,17 +894,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50733,
-    "LONGITUDE": 0.0066,
+    "LONGITUDE": 0.00661,
     "MMSI": 235112742,
     "NAME": "NEPTUNE CLIPPER",
     "NAVSTAT": 15,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-30 22:13:00 GMT",
+    "SOG": 0,
+    "TIME": "2026-12-30 23:12:59 GMT",
     "TYPE": 0,
-    "last_seen": "2026-12-30T21:13:29.568847",
+    "last_seen": "2026-12-30T22:13:39.238502",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-30T22:13:39.238502"
+  "last_seen": "2026-12-30T23:13:29.057416"
 }
