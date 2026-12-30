@@ -626,7 +626,7 @@
     "B": 6,
     "C": 2,
     "CALLSIGN": "MGQJ2",
-    "COG": 360,
+    "COG": 249.7,
     "D": 2,
     "DEST": "",
     "DRAUGHT": 0,
@@ -634,17 +634,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50971,
-    "LONGITUDE": -0.1171,
+    "LONGITUDE": -0.11715,
     "MMSI": 232025941,
     "NAME": "RNLI LIFEBOAT E10",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0.1,
-    "TIME": "2026-12-30 14:15:55 GMT",
+    "SOG": 0.4,
+    "TIME": "2026-12-30 15:14:15 GMT",
     "TYPE": 99,
-    "last_seen": "2026-12-30T13:14:13.183144",
+    "last_seen": "2026-12-30T14:16:18.107514",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-30T14:16:18.107514"
+  "last_seen": "2026-12-30T15:14:41.754449"
 }
