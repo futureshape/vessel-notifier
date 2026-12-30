@@ -919,7 +919,7 @@
     "B": 3,
     "C": 0,
     "CALLSIGN": "MLPR8",
-    "COG": 224.2,
+    "COG": 10.9,
     "D": 5,
     "DEST": "",
     "DRAUGHT": 0,
@@ -927,17 +927,17 @@
     "HEADING": 10,
     "IMO": 0,
     "LATITUDE": 51.49314,
-    "LONGITUDE": -0.12234,
+    "LONGITUDE": -0.12235,
     "MMSI": 232042335,
     "NAME": "ERRINGTON",
     "NAVSTAT": 15,
     "PAC": 1,
-    "ROT": -16,
-    "SOG": 0.1,
-    "TIME": "2026-12-30 07:16:06 GMT",
+    "ROT": 13,
+    "SOG": 0,
+    "TIME": "2026-12-30 08:18:56 GMT",
     "TYPE": 51,
-    "last_seen": "2026-12-30T06:23:23.216985",
+    "last_seen": "2026-12-30T07:16:10.421238",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-30T07:16:10.421238"
+  "last_seen": "2026-12-30T08:19:02.422811"
 }
