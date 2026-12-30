@@ -381,7 +381,7 @@
     "B": 3,
     "C": 4,
     "CALLSIGN": "2GYD6",
-    "COG": 237.7,
+    "COG": 124,
     "D": 1,
     "DEST": "",
     "DRAUGHT": 0,
@@ -389,17 +389,17 @@
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.47126,
-    "LONGITUDE": -0.1811,
+    "LONGITUDE": -0.18109,
     "MMSI": 235101487,
     "NAME": "MAZU",
     "NAVSTAT": 15,
     "PAC": 0,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-30 18:11:49 GMT",
+    "SOG": 0.2,
+    "TIME": "2026-12-30 19:08:47 GMT",
     "TYPE": 37,
-    "last_seen": "2026-12-30T17:13:42.923901",
+    "last_seen": "2026-12-30T18:16:24.667543",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-30T18:16:24.667543"
+  "last_seen": "2026-12-30T19:13:41.758574"
 }
