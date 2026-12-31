@@ -34,32 +34,33 @@
     "2026-12-27",
     "2026-12-28",
     "2026-12-29",
-    "2026-12-30"
+    "2026-12-30",
+    "2026-12-31"
   ],
   "last_full_data": {
     "A": 13,
     "B": 14,
     "C": 3,
     "CALLSIGN": "2JHR8",
-    "COG": 7.9,
+    "COG": 134,
     "D": 9,
     "DEST": "GRAVESENT",
     "DRAUGHT": 2.9,
     "ETA": "11-25 06:00",
-    "HEADING": 44,
+    "HEADING": 43,
     "IMO": 9803742,
-    "LATITUDE": 51.48758,
-    "LONGITUDE": -0.00102,
+    "LATITUDE": 51.48756,
+    "LONGITUDE": -0.00099,
     "MMSI": 235116011,
     "NAME": "LYNETTE D",
     "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-30 23:11:43 GMT",
+    "TIME": "2026-12-31 00:29:42 GMT",
     "TYPE": 52,
-    "last_seen": "2026-12-30T22:13:39.228450",
+    "last_seen": "2026-12-30T23:13:29.055934",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-30T23:13:29.055934"
+  "last_seen": "2026-12-31T00:31:29.329787"
 }
