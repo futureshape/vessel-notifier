@@ -808,21 +808,21 @@
     "D": 4,
     "DEST": "LONDON",
     "DRAUGHT": 0,
-    "ETA": "04-29 17:31",
+    "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
     "LATITUDE": 51.50207,
-    "LONGITUDE": -0.12309,
+    "LONGITUDE": -0.12311,
     "MMSI": 235054307,
     "NAME": "LONDON ROSE",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 0,
-    "TIME": "2026-12-31 20:14:16 GMT",
+    "SOG": 0.1,
+    "TIME": "2026-12-31 21:13:05 GMT",
     "TYPE": 60,
-    "last_seen": "2026-12-31T19:12:17.545841",
+    "last_seen": "2026-12-31T20:14:25.057098",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-31T20:14:25.057098"
+  "last_seen": "2026-12-31T21:13:09.074790"
 }
