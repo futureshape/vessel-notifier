@@ -828,32 +828,33 @@
     "2026-12-28",
     "2026-12-29",
     "2026-12-30",
-    "2026-12-31"
+    "2026-12-31",
+    "2027-01-01"
   ],
   "last_full_data": {
     "A": 30,
     "B": 8,
     "C": 2,
     "CALLSIGN": "MVLY9",
-    "COG": 9.1,
+    "COG": 8.7,
     "D": 7,
     "DEST": "LONDON",
     "DRAUGHT": 1,
     "ETA": "00-00 00:00",
     "HEADING": 511,
     "IMO": 0,
-    "LATITUDE": 51.49701,
-    "LONGITUDE": -0.12236,
+    "LATITUDE": 51.49838,
+    "LONGITUDE": -0.12184,
     "MMSI": 235056987,
     "NAME": "AURORA CLIPPER",
     "NAVSTAT": 0,
     "PAC": 1,
     "ROT": 128,
-    "SOG": 8.3,
-    "TIME": "2026-12-31 23:12:45 GMT",
+    "SOG": 5.7,
+    "TIME": "2027-01-01 00:36:05 GMT",
     "TYPE": 40,
-    "last_seen": "2026-12-31T22:13:39.244374",
+    "last_seen": "2026-12-31T23:13:02.821867",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-31T23:13:02.821867"
+  "last_seen": "2027-01-01T00:36:16.752984"
 }
