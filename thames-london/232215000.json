@@ -185,32 +185,33 @@
     "2026-12-04",
     "2026-12-05",
     "2026-12-11",
-    "2026-12-27"
+    "2026-12-27",
+    "2027-01-02"
   ],
   "last_full_data": {
     "A": 96,
     "B": 24,
     "C": 10,
     "CALLSIGN": "MXAW7",
-    "COG": 123.7,
+    "COG": 196.6,
     "D": 9,
-    "DEST": "DREDGEA458>GB CHN",
+    "DEST": "SOUTHEND>=GBCHN",
     "DRAUGHT": 7.2,
-    "ETA": "12-27 01:15",
+    "ETA": "01-02 06:15",
     "HEADING": 109,
     "IMO": 9151553,
-    "LATITUDE": 51.49602,
-    "LONGITUDE": 0.02071,
+    "LATITUDE": 51.49606,
+    "LONGITUDE": 0.0207,
     "MMSI": 232215000,
     "NAME": "SAND FALCON",
     "NAVSTAT": 5,
     "PAC": 0,
     "ROT": 0,
     "SOG": 0,
-    "TIME": "2026-12-27 07:11:37 GMT",
+    "TIME": "2027-01-02 06:18:51 GMT",
     "TYPE": 33,
-    "last_seen": "2026-12-27T06:20:52.384185",
+    "last_seen": "2026-12-27T07:14:05.718001",
     "received_by_stations": []
   },
-  "last_seen": "2026-12-27T07:14:05.718001"
+  "last_seen": "2027-01-02T06:20:18.873291"
 }
